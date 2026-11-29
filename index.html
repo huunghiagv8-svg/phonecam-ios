@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Cài đặt PhoneCam cho iPhone</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: #0b0c10;
+      color: #f3f4f6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: #161820;
+      border: 1px solid #262a36;
+      border-radius: 24px;
+      padding: 28px 22px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+    }
+    .icon {
+      width: 88px;
+      height: 88px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.45);
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    .sub { margin: 0 0 22px; color: #9ca3af; font-size: 14px; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      transition: transform 0.1s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); opacity: 0.9; }
+    .primary { background: #22c55e; color: #052e16; }
+    .secondary { background: #232736; color: #f3f4f6; border: 1px solid #32384c; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+    .grid .btn { margin-bottom: 0; font-size: 14px; padding: 12px 10px; }
+    .note {
+      margin-top: 16px;
+      padding: 12px 14px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      border-radius: 12px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #fde68a;
+      text-align: left;
+    }
+    .note b { color: #fef3c7; }
+    .meta { margin-top: 14px; font-size: 12px; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="icon" src="icon.png" alt="PhoneCam" />
+    <h1>PhoneCam iOS</h1>
+    <p class="sub">v2.0 · iOS 15+ · H.264 / HEVC · TLS 1.3 · Không báo nóng</p>
+
+    <a class="btn primary" href="itms-services://?action=download-manifest&url=https%3A%2F%2Fhuunghiagv8-svg.github.io%2Fphonecam-ios%2Fmanifest.plist">
+      Cài trực tiếp (Safari OTA)
+    </a>
+
+    <div class="grid">
+      <a class="btn secondary" href="apple-magnifier://install?url=https%3A%2F%2Fgithub.com%2Fhuunghiagv8-svg%2Fphonecam-ios%2Freleases%2Fdownload%2Fv2.0%2FPhoneCam.ipa">TrollStore</a>
+      <a class="btn secondary" href="altstore://install?url=https%3A%2F%2Fgithub.com%2Fhuunghiagv8-svg%2Fphonecam-ios%2Freleases%2Fdownload%2Fv2.0%2FPhoneCam.ipa">AltStore</a>
+    </div>
+    <div class="grid">
+      <a class="btn secondary" href="sidestore://install?url=https%3A%2F%2Fgithub.com%2Fhuunghiagv8-svg%2Fphonecam-ios%2Freleases%2Fdownload%2Fv2.0%2FPhoneCam.ipa">SideStore</a>
+      <a class="btn secondary" href="https://github.com/huunghiagv8-svg/phonecam-ios/releases/download/v2.0/PhoneCam.ipa">Tải file .IPA</a>
+    </div>
+
+    <div class="note">
+      <b>Lưu ý cài đặt trên iPhone:</b><br />
+      • Bản <b>.IPA hiện tại là bản chưa ký (unsigned)</b>.<br />
+      • Bấm <b>TrollStore / AltStore / SideStore</b> để cài 1 chạm trực tiếp từ Safari, hoặc bấm <b>Tải file .IPA</b> để ký bằng <b>ESign / Scarlet / Feather / Sideloadly</b>.<br />
+      • Nút <b>Cài trực tiếp (Safari OTA)</b> chỉ cài xong khi file .IPA đã được ký bằng chứng chỉ Apple Enterprise/Ad-Hoc (.p12 + .mobileprovision).
+    </div>
+
+    <div class="meta">Bundle ID: com.phonecam.ios · Size: 3.1 MB</div>
+  </main>
+</body>
+</html>
